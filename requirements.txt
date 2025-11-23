@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pandas
+numpy
+openai
+scikit-learn
+pydantic
+python-multipart
